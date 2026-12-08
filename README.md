@@ -62,7 +62,7 @@ Preview never starts an archive transfer.
 
 ## Build
 
-Open the repository in Android Studio with JDK 17 and Android SDK 35, then run the app configuration. With Gradle 8.11.1 installed:
+Open the repository in Android Studio with JDK 17 and Android SDK 35. The project uses Android Gradle Plugin 9.5.3 and the checked-in Gradle Wrapper 9.9.3 (with a pinned distribution SHA-256); a global Gradle installation is not required:
 
 ~~~bash
 ./gradlew --no-daemon :app:testDebugUnitTest
